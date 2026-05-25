@@ -1,0 +1,10 @@
+# Video files
+*.mp4
+video_segments/
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
